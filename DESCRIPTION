@@ -1,5 +1,5 @@
 Package: metainsight
-Version: 7.1.0
+Version: 7.2.0
 Title: A 'shiny' Application for Network Meta-Analysis
 Description: Conduct network meta-analyses through a graphical user interface using 'bnma',
     'gemtc' and 'netmeta' with additional analysis provided by 'meta' and 'metafor'.
@@ -28,19 +28,19 @@ Depends: R (>= 4.1.0)
 Imports: bayesplot, bnma (>= 1.4.0), bslib, coda, cookies, DT (>= 0.5),
         dplyr, gargoyle, gemtc (>= 1.1.1), ggiraphExtra, ggplot2,
         ggrepel, glue, gt, igraph, jsonlite, knitcitations, knitr,
-        MCMCvis, magick, meta (>= 8.1.0), metafor, mirai (>= 2.0.0),
-        netmeta (>= 3.1.0), patchwork, plotly, quarto, R6, rio,
-        rintrojs, rmarkdown, rsvg, shiny (>= 1.8.1), shinyalert,
-        shinybusy, shinyjs, stringr, shinyWidgets (>= 0.6.0), svglite,
-        tidyr, xml2
-Suggests: jsonvalidate, mockery, pdftools, shinytest2, testthat
+        MCMCvis, meta (>= 8.1.0), metafor, mirai (>= 2.0.0), netmeta
+        (>= 3.1.0), patchwork, plotly, quarto, R6, rio, rintrojs,
+        rmarkdown, rsvg, shiny (>= 1.8.1), shinyalert, shinybusy,
+        shinyjs, stringr, shinyWidgets (>= 0.6.0), svglite, tidyr, xml2
+Suggests: chromote, jsonvalidate, magick, mockery, pdftools,
+        shinytest2, testthat
 License: GPL-3
 URL:
 Encoding: UTF-8
-RoxygenNote: 7.3.3
 VignetteBuilder: quarto
+Config/roxygen2/version: 8.0.0
 NeedsCompilation: no
-Packaged: 2026-06-07 10:37:35 UTC; simon
+Packaged: 2026-12-10 12:46:36 UTC; ryanfield
 Author: Alex Sutton [aut, cre],
   Naomi Bradbury [aut],
   Ryan Field [aut],
@@ -54,4 +54,4 @@ Author: Alex Sutton [aut, cre],
   Suzanne Freeman [ctb]
 Maintainer: Alex Sutton <ajs22@leicester.ac.uk>
 Repository: CRAN
-Date/Publication: 2026-06-15 13:10:07 UTC
+Date/Publication: 2026-12-10 21:50:02 UTC
